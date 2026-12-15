@@ -12,13 +12,13 @@ A free desktop app for learning radiotherapy physics: walk through a linac bunke
 
 ## Install
 
-Click the file for your computer to download version 0.12.0. All versions are on the [Releases page](https://github.com/deae-eddine/first-fraction/releases).
+Click the file for your computer to download version 0.13.0. All versions are on the [Releases page](https://github.com/deae-eddine/first-fraction/releases).
 
 | Your computer | Download |
 |---|---|
-| Mac with an Apple chip (M1 or later) | [First-Fraction-0.12.0-mac-arm64.dmg](https://github.com/deae-eddine/first-fraction/releases/download/v0.12.0/First-Fraction-0.12.0-mac-arm64.dmg) |
-| Mac with an Intel chip | [First-Fraction-0.12.0-mac-x64.dmg](https://github.com/deae-eddine/first-fraction/releases/download/v0.12.0/First-Fraction-0.12.0-mac-x64.dmg) |
-| Windows 10 or 11 (64-bit) | [First-Fraction-0.12.0-windows-setup.exe](https://github.com/deae-eddine/first-fraction/releases/download/v0.12.0/First-Fraction-0.12.0-windows-setup.exe) |
+| Mac with an Apple chip (M1 or later) | [First-Fraction-0.13.0-mac-arm64.dmg](https://github.com/deae-eddine/first-fraction/releases/download/v0.13.0/First-Fraction-0.13.0-mac-arm64.dmg) |
+| Mac with an Intel chip | [First-Fraction-0.13.0-mac-x64.dmg](https://github.com/deae-eddine/first-fraction/releases/download/v0.13.0/First-Fraction-0.13.0-mac-x64.dmg) |
+| Windows 10 or 11 (64-bit) | [First-Fraction-0.13.0-windows-setup.exe](https://github.com/deae-eddine/first-fraction/releases/download/v0.13.0/First-Fraction-0.13.0-windows-setup.exe) |
 
 The app is not signed with a paid developer certificate, so your computer asks for confirmation the first time.
 
